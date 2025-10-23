@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
 
-class AppConstants{
-  static const Color kPrimaryColor=Color(0xff100B20);
-}
+   const Color kPrimaryColor=Color(0xff100B20);
+   const kTransitionDuration=Duration(milliseconds: 250);
